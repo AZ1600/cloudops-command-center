@@ -15,22 +15,22 @@
     "test:postgres": "vitest run --config vitest.postgres.config.ts"
   },
   "dependencies": {
-    "@clerk/nextjs": "^7.5.9",
+    "@clerk/nextjs": "^7.15.3",
     "@types/pg": "^8.20.0",
-    "next": "latest",
+    "next": "^16.5.3",
     "pg": "^8.22.0",
-    "react": "latest",
-    "react-dom": "latest"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "eslint": "latest",
-    "eslint-config-next": "latest",
-    "typescript": "latest",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.5.3",
+    "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   }
 }
